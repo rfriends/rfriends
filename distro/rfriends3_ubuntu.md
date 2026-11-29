@@ -93,7 +93,11 @@ sudoがない場合
 再起動が必要かもしれません。  
   
 4) 実行shは、install_ubuntu.sh または、install_ubuntu_apache2.sh です。  
-ただしinstall_ubuntu.sh をおすすめします。
+  
+> [!CAUTION]  
+> install_ubuntu.sh をおすすめします。    
+> ubuntu 26.04以上の場合、追加設定が必要になります。    
+> FAQ 091を参照 [faq](https://rfriends.github.io/rfriends/manual/faq.html)   
   
 ## ３．rfriends3のダウンロードとインストール  
   
