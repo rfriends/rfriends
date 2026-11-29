@@ -27,6 +27,20 @@ brew update
 brew upgrade  
   
 <hr>  
+
+### 091 Ubuntu 26.04でapache2の場合、read only filesystemエラーが出る
+  
+ユーザをhogehogeとすると  
+  
+```  
+$ sudo systemctl edit apache2  
+[Service]  
+ReadWritePaths=/var/log/apache2 /home/hogehoge/rfriends3 /home/hogehoge/smbdir /home/hogehoge/tmp  
+  
+$ sudo systemctl restart apache2  
+```  
+  
+これがむつかしい方はlighttpdを使用してください。  
   
 ### 090 NHKらじるで、同じ番組なのにリアルタイムと聞き逃しでファイルのサイズが違う。   
   
