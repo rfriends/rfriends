@@ -15,7 +15,7 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
 ![1](https://github.com/user-attachments/assets/38b186a6-e203-43b2-a2d9-27e2d07aae42)
   
 初 版　2024/02/23  
-第35版　2026/08/05
+第36版　2026/11/30
   
 ## １．ディストリビューション  
 
@@ -31,7 +31,7 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
   
 |最終確認|判定|ディストロ|Ver.|備考|   
 |---|:---:|---|---|---|  
-|2026/06/05|〇|Arch linux|rolling|26.06.01|   
+|2026/11/30|〇|Arch linux|rolling|26.06.01|   
 |2026/05/02|〇|Manjaro linux|rolling|26.0.4|   
 |2026/06/05|〇|Cachy linux|rolling|26.04.26|   
 |2026/06/05|〇|EndeavourOS|rolling|26.04.27|   
@@ -48,10 +48,44 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
 1) システムを最新にし、アプリを追加する。  
 2) 実行するユーザを追加し、管理者権限を付加する。  
 3) その他   
-  
+
+#### 2.1.1 Sandboxの確認  
+
+以下を実行してください。  
 ```  
 # pacman -Syu
+```
+  
+次のようなメッセージが出る場合、以下の処理を行ってください。
+でない場合は、2.1.2に進んでください。
 
+```  
+# pacman -Syu
+:: Synchronizing package databases...
+error: restricting filesystem access failed because Landlock is not supported by the kernel!
+error: switching to sandbox user 'alpm' failed!
+error: failed to synchronize all databases (failed to retrieve some files)
+```
+    
+Sandboxを無効にする。  
+  
+```  
+# sudo nano /etc/pacman.conf
+[options]
+DisableSandbox
+```
+
+keyの初期化を行う。  
+  
+```  
+pacman-key --init
+pacman-key --populate archlinux
+pacman -Syu
+```  
+
+#### 2.1.2 アプリとユーザ追加  
+  
+```  
 # pacman -S vi
 # pacman -S sudo
 # pacman -S git
@@ -79,10 +113,6 @@ sudo locale-gen　
 sudo localectl set-locale LANG=ja_JP.UTF-8　
 localectl status　
 ```  
-  
-### 2.3 インストール
-  
-実行shは、install_arch.sh です。  
   
       
 ## ３．rfriends3のダウンロードとインストール  
