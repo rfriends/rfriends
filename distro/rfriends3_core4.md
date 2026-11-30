@@ -34,7 +34,7 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
 |---|:---:|---|---|---|  
 |2025/07/18|〇|Alpine|3.21|install_alpine.sh<br>init(OpenRC)|  
 |2025/08/16|〇|Alpine|3.22|install_alpine.sh<br>init(OpenRC)|  
-|2026/11/30|〇|Alpine|3.24|install_alpine.sh<br>init(OpenRC)|  
+|2026/11/30|〇|Alpine|3.24.4|install_alpine.sh<br>init(OpenRC)|  
 |2025/04/25|〇|openSUSE|15.6|install_suse.sh|  
 
   
