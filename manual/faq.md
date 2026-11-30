@@ -40,7 +40,7 @@ ReadWritePaths=/var/log/apache2 /home/hogehoge/rfriends3 /home/hogehoge/smbdir /
 $ sudo systemctl restart apache2  
 ```  
   
-これがむつかしい方はlighttpdを使用してください。  
+なお、2026/11/30以降、新規インストールする場合は自動で行うため不要になりました。  
   
 ### 090 NHKらじるで、同じ番組なのにリアルタイムと聞き逃しでファイルのサイズが違う。   
   
