@@ -19,7 +19,7 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
 ![1](https://github.com/user-attachments/assets/38b186a6-e203-43b2-a2d9-27e2d07aae42)
   
 初 版　2024/02/23  
-第31版　2026/02/15  
+第32版　2026/11/30
   
 ## １．ディストリビューション  
 
@@ -34,6 +34,7 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
 |---|:---:|---|---|---|  
 |2025/07/18|〇|Alpine|3.21|install_alpine.sh<br>init(OpenRC)|  
 |2025/08/16|〇|Alpine|3.22|install_alpine.sh<br>init(OpenRC)|  
+|2026/11/30|〇|Alpine|3.24|install_alpine.sh<br>init(OpenRC)|  
 |2025/04/25|〇|openSUSE|15.6|install_suse.sh|  
 
   
@@ -105,6 +106,8 @@ https://dl-cdn.alpinelinux.org/alpine/edge/testing
 # usermod -G wheel ユーザ名
 
 # visudo
+  
+## Uncomment to allow members of group wheel to execute any command
 %wheel ALL=(ALL:ALL) ALL
 ```
   
