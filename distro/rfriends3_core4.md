@@ -57,14 +57,14 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
   
 2) リポジトリ設定  
   
-v3.22はバージョンにより異なる。  
+v3.24の部分はバージョンにより異なる。(ここでは、v3.24)
 communityリポジトリを有効にする。(#を削除)  
 testingを追加する。(atomicparsleyのため)  
   
 ```  
 # vi /etc/apk/repositories
-https://dl-cdn.alpinelinux.org/alpine/v3.22/main
-https://dl-cdn.alpinelinux.org/alpine/v3.22/community
+https://dl-cdn.alpinelinux.org/alpine/v3.24/main
+https://dl-cdn.alpinelinux.org/alpine/v3.24/community
 https://dl-cdn.alpinelinux.org/alpine/edge/testing
 ```  
     
