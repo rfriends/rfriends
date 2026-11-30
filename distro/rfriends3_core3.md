@@ -70,7 +70,7 @@ error: failed to synchronize all databases (failed to retrieve some files)
 Sandboxを無効にする。  
   
 ```  
-# sudo nano /etc/pacman.conf
+# nano /etc/pacman.conf
 [options]
 DisableSandbox
 ```
