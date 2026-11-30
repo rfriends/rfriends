@@ -95,8 +95,9 @@ pacman -Syu
 # useradd -m -G wheel ユーザ名 
 # passwd ユーザ名 
 
-# visudo
-%wheel ALL=(ALL:ALL) ALL
+# visudo  
+## Uncomment to allow members of group wheel to execute any command  
+%wheel ALL=(ALL:ALL) ALL  
 ```
 
 ### 2.2 Omega Linux　（または、英語版でインストールした場合）　  
