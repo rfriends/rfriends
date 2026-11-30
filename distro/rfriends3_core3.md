@@ -99,10 +99,13 @@ pacman -Syu
 
 ## Uncomment to allow members of group wheel to execute any command  
 %wheel ALL=(ALL:ALL) ALL  
-
-# exit
 ```
-
+  
+logoutする。  
+```  
+# exit  
+```  
+  
 ### 2.2 Omega Linux　（または、英語版でインストールした場合）　  
   
 Omega Linuxの場合は、Englishでインストールして日本語化しないと文字化けします。
