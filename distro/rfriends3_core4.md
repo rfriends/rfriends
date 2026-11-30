@@ -82,6 +82,8 @@ https://dl-cdn.alpinelinux.org/alpine/edge/testing
 # addgroup ユーザ名 wheel
 
 # visudo
+  
+## Uncomment to allow members of group wheel to execute any command  
 %wheel ALL=(ALL:ALL) ALL
 ```  
   
