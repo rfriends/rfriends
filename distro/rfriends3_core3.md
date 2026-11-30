@@ -56,7 +56,7 @@ Linux/BSD版は、ディストリビューションにより以下の5つに分�
 # pacman -Syu
 ```
   
-次のようなメッセージが出る場合、以下の処理を行ってください。
+次のようなメッセージが出る場合、以下の処理(1,2,3)を行ってください。  
 でない場合は、2.1.2に進んでください。
 
 ```  
@@ -67,15 +67,17 @@ error: switching to sandbox user 'alpm' failed!
 error: failed to synchronize all databases (failed to retrieve some files)
 ```
     
-Sandboxを無効にする。  
+1) Sandboxを無効にする。  
   
 ```  
 # nano /etc/pacman.conf
 [options]
 DisableSandbox
 ```
-
-keyの初期化を行う。  
+  
+2) システムを再起動する。  
+  
+3) keyの初期化を行う。  
   
 ```  
 pacman-key --init
