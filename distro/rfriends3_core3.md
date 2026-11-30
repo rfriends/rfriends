@@ -132,6 +132,7 @@ localectl status　
 > 必ず２で確認したユーザでログインしてください。    
   
 　ディストリビューション別のrfriends3インストールスクリプト（install_arch.sh）を実行します。  
+ 標準(推奨)Webサーバはlighttpdですが、apacheの場合は、install_arch_apache2.shを実行してください。  
  各種ツールがインストールされ、ホームディレクトリにrfriends3ディレクトリが作成されます。  
   
 > [!CAUTION]
