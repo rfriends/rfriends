@@ -182,8 +182,17 @@ NetBSD
 $ sh install_netbsd.sh
 OpenBSD
 $ sh install_openbsd.sh  
-```  
+```
   
+日付の確認をおこなってください。  
+```  
+$ date  
+Tue Dec 1 18:36:11 JSt 2026  
+  
+もし、日付がずれていたら設定してください。    
+$date 2612011836  
+```
+    
 これでインストールは完了です。  
 再起動してください。  
 ```
