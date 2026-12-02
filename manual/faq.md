@@ -33,7 +33,7 @@ brew upgrade
 timefreeではradikoとのやり取りの関係から、データ取得に時間がかかるため、非力なマシンでは開始までに時間がかかってしまいます。  
 そのため、2時間番組等は、一旦録音して再生することをお勧めします。 
   
-### 091 Ubuntu 26.04でapache2の場合、read only filesystemエラーが出る
+### 091 Ubuntu 26.04でapache2の場合、read only filesystemエラーが出る。  
   
 ユーザをhogehogeとすると  
   
