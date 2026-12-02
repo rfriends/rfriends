@@ -98,17 +98,3 @@ rfriends3はいろいろな機種・OSに対応しています。
   
 ![gallery](https://github.com/user-attachments/assets/fed28352-0636-472e-9015-51abea05e17a)  
   
-
-
-  
-
-  
-#Raspios #Windows #Linux #BSD #macOS #ChromeOS   
-#docker #wsl #Termux #Volumio #MoodeAudio  
-#radiko #ラジコ #NHK #らじるらじる #タイムフリー #タイムフリー30 #エリアフリー   
-#聞き逃し #ゴガク #aiチャプター  
-#ポッドキャスト #applepodcast #ニッポン放送podcast   
-#nhkpodcast #jfnpodcast #radikopodcast  
-#OTTAVA #AFNGO  
-#コミュニティFM #リスラジ #ListenRadio #JCBA #FM++    
-  
