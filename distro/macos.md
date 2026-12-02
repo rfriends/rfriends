@@ -1,3 +1,8 @@
+---
+title: macOS版rrfriends3でラジオ録音
+tags: [rfriends3, macos, ラジオ録音]
+---
+
 ## macOS版rfriends3でラジオ録音   
   
 　rfriends3はWEBベースで操作が簡単になっています。 
