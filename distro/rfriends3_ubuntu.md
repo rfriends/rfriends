@@ -1,3 +1,8 @@
+---
+title: Ubuntu版rfriends3でラジオ録音
+tags: [rfriends3, ubuntu, ラジオ録音]
+---
+
 ## Ubuntu版rfriends3でラジオ録音    
   
 > [!IMPORTANT]  
