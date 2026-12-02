@@ -1,3 +1,8 @@
+---
+title: rfriends3のFAQ
+tags: [rfriends3, FAQ]
+---
+
 ## FAQ一覧    
 以下に掲示板等での質問を元にFAQを追加していきます。    
   
