@@ -1,3 +1,8 @@
+---
+title: Windows版rfriends3でラジオ録音
+tags: [rfriends3, windows, ラジオ録音]
+---
+
 ## Windows版rfriends3でラジオ録音  
   
 > [!IMPORTANT]  
