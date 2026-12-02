@@ -43,11 +43,10 @@
 
         {% if page.tags.size > 0 %}
           <div class="page-tags" style="margin-top: 2em; font-size: 0.9em; color: #666;">
-            {% for tag in page.tags %}
-              <span style="margin-right: 8px;">#{{ tag }}</span>
-            {% endfor %}
+            関連キーワード：{{ page.tags | join: ' / ' }}
           </div>
         {% endif %}
+
       </section>
     </div>
     <!-- FOOTER  -->
