@@ -1,3 +1,8 @@
+---
+title: ミュージックプレーヤーVolumio版rfriends3でラジオ録音(改) 
+tags: [rfriends3, volumio, ラジオ録音]
+---
+
 ## ミュージックプレーヤーVolumio版rfriends3でラジオ録音(改)  
   
 　raspberry piのミュージックプレーヤーvolumio上にrfriendsをインストールするという企画です。  
