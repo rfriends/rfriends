@@ -1,3 +1,8 @@
+---
+title: Debian版rfriends3でラジオ録音
+tags: [rfriends3, debian, ラジオ録音]
+---
+
 ## Debian版rfriends3でラジオ録音    
   
 > [!IMPORTANT]  
