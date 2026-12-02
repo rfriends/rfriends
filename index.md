@@ -57,11 +57,11 @@ rfriends3はいろいろな機種・OSに対応しています。
   
 |#  |機種        |OS|備考|
 |:--:|:------  | :-------------------------------------- |:-----|
-| 1| **Linux**     |・[Ubuntu](distro/rfriends3_ubuntu.md)　[Debian](distro/rfriends3_debian.md)||
+| 1| **Linux**     |・[Ubuntu](distro/rfriends3_ubuntu.md)　・[Debian](distro/rfriends3_debian.md)||
 | 2| **Windows**   |・[Windows](distro/windows.md)|| 
 | 3| **mac**     |・[macOS](distro/macos.md)<br>||
 | 5| コンテナ   |・[Docker(Linux,Windows,macOS)](distro/docker.md)||
-| 6| ラズベリーパイ  |・[RaspberryPi -image-](distro/raspi_image.md)<br>・[Volumio](distro/volumio.md)　[moode audio](distro/moode.md)|| 
+| 6| ラズベリーパイ  |・[RaspberryPi -image-](distro/raspi_image.md)<br>・[Volumio](distro/volumio.md)　・[moOde audio](distro/moode.md)|| 
 | 7| スマートフォン |・[Termux](distro/termux.md)|**[余ったスマホでラジオ録音](distro/termux.md)** |
 
 #### 2.2 対応機種・OS (全て)    
