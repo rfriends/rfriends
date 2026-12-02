@@ -15,7 +15,7 @@ rfriends3の特徴
 * PC,MAC,スマホ等WEBブラウザ(chrome,edge,firefox,safari等)が動作するものであれば、操作する端末はなんでも可能です。
 * sambaによるファイル共有、従来のsshによるcuiアクセスもできます。
 
-録音・再生・聴取機能 
+録音・予約・再生・聴取機能 
   
 * ラジコ、NHKらじるらじる、タイムフリー30、エリアフリー、聞き逃し、ゴガク
 * ポッドキャスト（apple, lfr, nhk, jfn, radiko）
