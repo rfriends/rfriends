@@ -1,3 +1,8 @@
+---
+title: ミュージックプレーヤーMoOde版rfriends3でラジオ録音 
+tags: [rfriends3, moodeaudio, ラジオ録音]
+---
+
 ## ミュージックプレーヤーMoOde版rfriends3でラジオ録音  
   
 ミュージックプレーヤーMoOde上にrfriendsをインストールするという企画です。  
