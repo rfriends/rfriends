@@ -1,3 +1,8 @@
+---
+title: Linux版rfriends3でラジオ録音（その他）
+tags: [rfriends3, alpine, opensuse, ラジオ録音]
+---
+
 ## Linux版rfriends3でラジオ録音（その他）  
   
 rfriends2はCLIベースでしたが、rfriends3はCLIに加えてWEBベースで操作が簡単になっています。  
