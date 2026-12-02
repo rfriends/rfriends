@@ -5,7 +5,14 @@
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,maximum-scale=2">
-    <meta property="og:image" content="https://raw.githubusercontent.com/rfriends/rfriends/main/images/rfriends3.png">
+    <meta property="og:image" content="https://githubusercontent.com">
+
+    {% if page.tags.size > 0 %}
+      <meta name="keywords" content="{{ page.tags | join: ', ' }}">
+    {% elsif site.site_tags.size > 0 %}
+      <meta name="keywords" content="{{ site.site_tags | join: ', ' }}">
+    {% endif %}
+
     <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 
 {% seo %}
@@ -29,30 +36,32 @@
           {% endif %}
         </header>
     </div>
-
     <!-- MAIN CONTENT -->
     <div id="main_content_wrap" class="outer">
       <section id="main_content" class="inner">
         {{ content }}
+
+        {% if page.tags.size > 0 %}
+          <div class="page-tags" style="margin-top: 2em; font-size: 0.9em; color: #666;">
+            {% for tag in page.tags %}
+              <span style="margin-right: 8px;">#{{ tag }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
       </section>
     </div>
-
     <!-- FOOTER  -->
     <div id="footer_wrap" class="outer">
       <footer class="inner">
-        <p>#Raspios #Windows #Linux #BSD #macOS #ChromeOS
-#docker #wsl #Termux #Volumio #MoodeAudio
-#ラジオ録音 #ラジコ #radiko #NHK #らじるらじる #タイムフリー #タイムフリー30 #エリアフリー
-#聞き逃し #ゴガク #aiチャプター
-#ポッドキャスト #applepodcast #ニッポン放送podcast
-#nhkpodcast #jfnpodcast #radikopodcast
-#OTTAVA #AFNGO
-#コミュニティFM #リスラジ #ListenRadio #JCBA #FM++
-</p>
+        {% if site.site_tags.size > 0 %}
+          <p class="site-tags" style="font-size: 0.85em; line-height: 1.6;">
+            {% for tag in site.site_tags %}#{{ tag }} {% endfor %}
+          </p>
+        {% endif %}
         {% if site.github.is_project_page %}
         <p class="copyright">{{ site.title | default: site.github.repository_name }} maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
         {% endif %}
-        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+        <p>Published with <a href="https://github.com">GitHub Pages</a></p>
       </footer>
     </div>
   </body>
