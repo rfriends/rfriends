@@ -1,9 +1,10 @@
+---
+title: rfriends3のマニュアル
+tags: [rfriends3, マニュアル, 使い方, チュートリアル, 録音設定]
+---
 
 ## rfriends3のマニュアル  
----
-tags: [rfriends3, manual]
----  
-> [!NOTE]
+  
 > 現在、マニュアルが最新機能に追いついていません、
 > 以下を補足で参考にしてください。    
 > https://rfriends.github.io/rfriends/tech/  
