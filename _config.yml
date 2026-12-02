@@ -5,3 +5,41 @@ plugins:
   - jekyll-sitemap
 google_analytics: G-M55E6TSHC4
 theme: jekyll-theme-slate
+# サイト共通の検索用タグ（フッターに表示）
+site_tags:
+  - Raspios
+  - Windows
+  - Linux
+  - BSD
+  - macOS
+  - ChromeOS
+  - docker
+  - wsl
+  - Termux
+  - Volumio
+  - MoodeAudio
+  - ラジオ録音
+  - ラジコ
+  - radiko
+  - NHK
+  - らじるらじる
+  - タイムフリー
+  - タイムフリー30
+  - エリアフリー
+  - 聞き逃し
+  - ゴガク
+  - aiチャプター
+  - ポッドキャスト
+  - applepodcast
+  - ニッポン放送podcast
+  - nhkpodcast
+  - jfnpodcast
+  - radikopodcast
+  - OTTAVA
+  - AFNGO
+  - コミュニティFM
+  - リスラジ
+  - ListenRadio
+  - JCBA
+  - FM++
+
