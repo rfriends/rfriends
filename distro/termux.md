@@ -1,5 +1,9 @@
-## Termux版rfriends3でラジオ録音    
+---
+title: Termux版rfriends3でラジオ録音
+tags: [rfriends3, termux, android, ラジオ録音]
+---
 
+## Termux版rfriends3でラジオ録音    
   
 > [!IMPORTANT]  
 > PHP2shell脆弱性の対応状況(2026/10/24)  
