@@ -1,3 +1,8 @@
+---
+title: BSD版rfriends3でラジオ録音
+tags: [rfriends3, freebsd, netbsd, openbsd, ラジオ録音]
+---
+
 ## BSD版rfriends3でラジオ録音  
   
 rfriends2はCLIベースでしたが、rfriends3はCLIに加えてWEBベースで操作が簡単になっています。  
