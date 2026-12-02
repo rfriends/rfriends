@@ -1,3 +1,8 @@
+---
+title: Linux版rfriends3でラジオ録音（CentOS Stream） 
+tags: [rfriends3, centos, stream, ラジオ録音]
+---
+
 ## Linux版rfriends3でラジオ録音（CentOS Stream）  
   
 rfriends2はCLIベースでしたが、rfriends3はCLIに加えてWEBベースで操作が簡単になっています。  
