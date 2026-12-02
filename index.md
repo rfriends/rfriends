@@ -5,12 +5,8 @@
 > rfriends3がインストールできない件は、現在復旧しています。(2026/11/24)
 >   
 > PHP2shell脆弱性の対応状況(2026/10/22)  
->
-> FAQ参照のこと。  
-> 081 PHP2shell脆弱性が問題になっていますが、大丈夫でしょうか？  
-> [https://rfriends.github.io/rfriends/manual/faq.html](https://rfriends.github.io/rfriends/manual/faq.html)
->
-> また、それぞれのインストールページに確認次第、具体的な方法を記述しています。  
+> FAQ参照 (081 PHP2shell脆弱性が問題になっていますが、大丈夫でしょうか？)    
+> [https://rfriends.github.io/rfriends/manual/faq.html](https://rfriends.github.io/rfriends/manual/faq.html)    
   
 rfriends3の特徴  
 
@@ -25,22 +21,16 @@ rfriends3の特徴
 * ポッドキャスト（apple, lfr, nhk, jfn, radiko）
 * OTTAVA、AFN GO、コミュニティFM (リスラジ -ListenRadio-、JCBA, FM++)
 * radiko タイムフリーのaiチャプターに対応。  
-
-おすすめ
-  
-* **[余ったスマホでラジオ録音](distro/termux.md)**     
-　　
-  
+   
 rfriends3の操作イメージ         
-
 <img width="400" alt="rfriends3配信アーキテクチャ図" src="https://github.com/user-attachments/assets/4b0deb97-5aeb-4d9b-aeeb-717e7c77714a" />
   
  * [お知らせ](info.md)  
- * [rfriendsに関するコメントはこちらに](comment.md)
+ * ~~[rfriendsに関するコメントはこちらに](comment.md)~~
  * [rfriendsを応援してください](donation.md)
   
 初版：2023/07/12  
-改版：2026/09/07  
+改版：2026/12/02
     
 ### １．rfriends3関連のリンク一覧    
  
@@ -57,11 +47,26 @@ rfriends3の操作イメージ
 |9|[レスキュー](https://rfriends.github.io/rfriends/manual/rescue.html)|rfriends3システムの起動不可等からの回復|
 |10|[リンク](https://rfriends.github.io/rfriends/url.html)|関連WebSite 一覧|
   
-### ２．rfriends3のインストール  
+### ２．rfriends3の対応機種・OS  
   
-rfriends3はいろいろな機種に対応しています。  
+rfriends3はいろいろな機種・OSに対応しています。  
 下記の**OS部分**をクリックすれば各機種用インストール方法にジャンプできます。  　
 
+#### 2.1 おすすめ 
+特に、おすすめをセレクトしました。  
+  
+|#  |機種        |OS|備考|
+|:--:|:------  | :-------------------------------------- |:-----|
+| 1| **Linux**     |・[Ubuntu](distro/rfriends3_ubuntu.md)　[Debian](distro/rfriends3_debian.md)||
+| 2| **Windows**   |・[Windows](distro/windows.md)|| 
+| 3| **mac**     |・[macOS](distro/macos.md)<br>||
+| 5| コンテナ   |・[Docker(Linux,Windows,macOS)](distro/docker.md)||
+| 6| ラズベリーパイ  |・[RaspberryPi -image-](distro/raspi_image.md)<br>・[Volumio](distro/volumio.md)　[moode audio](distro/moode.md)|| 
+| 7| スマートフォン |・[Termux](distro/termux.md)|**[余ったスマホでラジオ録音](distro/termux.md)** |
+
+#### 2.2 全部  
+対応機種、すべてのラインナップです。  
+  
 |#  |機種        |OS|備考|
 |:--:|:------  | :-------------------------------------- |:-----|
 | 1| **Linux**     |・[Ubuntu / Mint / Zorin](distro/rfriends3_ubuntu.md)<br>・[Debian](distro/rfriends3_debian.md)<br>・[Stream / Rocky / Alma / Fedora](distro/rfriends3_core2.md)<br>・[arch linux](distro/rfriends3_core3.md)<br>・[Alpine linux](distro/rfriends3_core4.md)<br>・[openSUSE](distro/rfriends3_core4.md)<br>・[slackware](distro/rfriends3_slackware.md)<br><br>・[(easy インストール) Ubuntu 版](tech/33.md)<br>・[(easy インストール) Debian 版](tech/34.md)|Ubuntu,Debianが人気|
@@ -74,12 +79,12 @@ rfriends3はいろいろな機種に対応しています。
 | 8| Chromebook  |・[Linux開発環境](distro/chromeos.md)|| 
 | 9| iPhone / iPad |・[iSH Shell](distro/ios.md)|| 
 | 10| 仮想（qemu）   |・[Windows](distro/win_qemu.md)<br>・[Linux](distro/linux_qemu.md)<br>・[macOS](distro/macos_qemu.md)||
-| 11| Live USB   |・[MX Linux](distro/liveusb.md)|お試しに最適|
-
-
-   
+| 11| Live USB   |・[MX Linux](distro/liveusb.md)|お試しに最適|  
+  
 > [!NOTE]
-> WebサーバはLighttpdが標準ですが、非サポートの場合はビルトインサーバになります。  
+> WebサーバはLighttpdが標準ですが、Apache2 にも一部対応しています。  
+> 非サポートの場合はビルトインサーバになります。
+>   
 > 仮想環境の場合、sambaはポート転送設定が必要になります。
   
 ### ３．rfriends3スクリーンショット  
