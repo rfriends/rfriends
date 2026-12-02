@@ -89,12 +89,31 @@ rfriends3はいろいろな機種・OSに対応しています。
   
 ### ３．rfriends3スクリーンショット  
   
-<img width="600"  alt="clip_5" src="https://github.com/user-attachments/assets/7e479ad1-8511-4b9d-a9ac-0ef8934cfd12" />
-
+・メインメニュー  
+<img width="502" height="565" alt="1" src="https://github.com/user-attachments/assets/acd5a6f8-1025-4607-8da6-61f56935ca68" />  
   
-![play](https://github.com/user-attachments/assets/8bf5cdd9-9702-412b-8165-8cbab928941a)
+・ラジコ  
+<img width="502" height="446" alt="2" src="https://github.com/user-attachments/assets/4587cbeb-1711-4b49-8d9d-5d0ad10dfe5f" />  
   
-![cli](https://github.com/user-attachments/assets/3e0df727-f70d-4e05-82b2-2b502c56b993)
+・タイムフリー  
+<img width="502" height="445" alt="3" src="https://github.com/user-attachments/assets/ed52d016-2e73-455b-b1d1-b812ec069c36" />  
   
-![gallery](https://github.com/user-attachments/assets/fed28352-0636-472e-9015-51abea05e17a)  
+・ポッドキャスト（選択）  
+<img width="502" height="428" alt="4" src="https://github.com/user-attachments/assets/3d690001-34f5-4896-a517-3265fa1a6575" />  
   
+・ポッドキャスト  
+<img width="502" height="428" alt="5" src="https://github.com/user-attachments/assets/ecd5739f-8189-46ef-a2c7-5f30a68434d1" />  
+  
+・コミュニティFM(選択）  
+<img width="502" height="429" alt="6" src="https://github.com/user-attachments/assets/e18aaffd-04a8-4e64-9179-9071ce7e8884" />  
+  
+・コミュニティFM  
+<img width="502" height="290" alt="7" src="https://github.com/user-attachments/assets/80e2986f-35c6-40a1-af20-bfd064f3ade8" />  
+  
+・メインメニュー（CUI)  
+<img width="502" height="480" alt="8" src="https://github.com/user-attachments/assets/e9360206-6b8f-4a1c-bbad-d428526ce7ed" />  
+  
+・ギャラリー    
+![gallery](https://github.com/user-attachments/assets/fed28352-0636-472e-9015-51abea05e17a)    
+  
+    
