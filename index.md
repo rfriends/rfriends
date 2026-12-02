@@ -102,6 +102,9 @@ rfriends3はいろいろな機種・OSに対応しています。
 
   
 
-    
-
-ラジオ録音 radiko ラジコ タイムフリー エリアフリー らじるらじる 聞き逃し ゴガク  ポッドキャスト Windows Linux macOS RaspberrypiOS ChromeOS Termux Volumio MoodeAudio docker
+  
+#Raspios #Windows #Linux #BSD #macOS #ChromeOS #docker #wsl #Termux #Volumio #MoodeAudio  
+#ラジコ #NHK #らじるらじる #タイムフリー #タイムフリー30 #エリアフリー #聞き逃し #ゴガク #aiチャプター  
+#ポッドキャスト #applepodcast #ニッポン放送podcast #nhkpodcast #jfnpodcast #radikopodcast  
+#OTTAVA #AFNGO #コミュニティFM #リスラジ #ListenRadio #JCBA #FM++  
+  
