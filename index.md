@@ -30,7 +30,7 @@ rfriends3の操作イメージ
  * [rfriendsを応援してください](donation.md)
   
 初版：2023/07/12  
-改版：2026/12/02
+改版：2026/12/06
     
 ### １．rfriends3関連のリンク一覧    
  
@@ -78,8 +78,10 @@ rfriends3はいろいろな機種・OSに対応しています。
 | 7| スマートフォン |・[Termux](distro/termux.md)<br>・[android linux terminal](distro/rfriends3_core.md)<br>・[UserLAnd](distro/userland.md)|Termux は特にお勧め|
 | 8| Chromebook  |・[Linux開発環境](distro/chromeos.md)|| 
 | 9| iPhone / iPad |・[iSH Shell](distro/ios.md)|| 
-| 10| 仮想（qemu）   |・[Windows](distro/win_qemu.md)<br>・[Linux](distro/linux_qemu.md)<br>・[macOS](distro/macos_qemu.md)||
-| 11| Live USB   |・[MX Linux](distro/liveusb.md)|お試しに最適|  
+| 10| 仮想（qemu）   |・[Windows](distro/win_qemu.md)<br>・[Linux](distro/linux_qemu.md)<br>・[macOS](distro/macos_qemu.md)<br>||
+| 11| 仮想（wasm）   |・[unkernel(CLI)](tech/38.md)||
+| 12| Live USB   |・[MX Linux](distro/liveusb.md)|お試しに最適| 
+
   
 > [!NOTE]
 > WebサーバはLighttpdが標準ですが、Apache2 にも一部対応しています。  
