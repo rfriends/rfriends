@@ -42,6 +42,7 @@
 |36|[Genymobile scrcpyでtermuxを簡単インストール](36.md)||
 |37|[radikoタイムフリーのAIチャプター対応について](37.md)||
 |38|[unkernelにrfriends3をインストールする方法](38.md)||
+|39|[2026年radikoで聴かれた番組は？](39.md)||
 
 
 
