@@ -25,7 +25,8 @@ rfriends3の特徴
 rfriends3の操作イメージ         
 <img width="400" alt="rfriends3配信アーキテクチャ図" src="https://github.com/user-attachments/assets/4b0deb97-5aeb-4d9b-aeeb-717e7c77714a" />
   
- * [お知らせ](info.md)  
+ * [お知らせ](info.md)
+ * Xの [@rfriends2017](https://x.com/rfriends2017) をフォローすると、Verupや障害情報が入手できます。  　 
  * ~~[rfriendsに関するコメントはこちらに](comment.md)~~
  * [rfriendsを応援してください](donation.md)
   
