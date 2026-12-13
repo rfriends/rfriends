@@ -29,7 +29,7 @@ Apache2版を追加しました。(2025/08/15)
 ![1](https://github.com/user-attachments/assets/38b186a6-e203-43b2-a2d9-27e2d07aae42)
   
 初 版　2024/02/23  
-第35版　2026/08/08 
+第36版　2026/12/13 
   
 ## １．ディストリビューション  
 
@@ -48,13 +48,9 @@ Apache2版を追加しました。(2025/08/15)
 |2025/04/26|◎| Debian (Bookworm)|12||  
 |2026/04/24|〇| Debian (Trixie)|13.4||  
 |2025/05/02|〇| Kali linux|-||  
-|2026/02/09|△| eLxr linux|12.0.0|注１|  
+|2026/12/13|△| eLxr linux|26.04|13 new!|  
 ||-| Sparky linux 8.1|13||  
 ||-| LMDE7(Linux Mint Debian Edition)|13||  
-  
-> [!CAUTION]
-> 注１）eLxrの場合、/etc/apt/source.listに以下を追加  
-> deb https://deb.debian.org/debian trixie contrib main
   
  ・linux開発環境  
    
@@ -77,6 +73,29 @@ Apache2版を追加しました。(2025/08/15)
   
   
 ## ２．インストール準備  
+
+### 2.1 exlrの場合  
+  
+他のディストリの場合は、2.2へ  
+  
+```  
+$ sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak
+
+$ sudo vi /etc/apt/sources.list.d/tiler.list
+deb https://mirror.elxr.dev/elxr bianca main main-debian-community non-free-firmware contrib
+deb https://mirror.elxr.dev/elxr bianca-updates main main-debian-community non-free-firmware contrib
+deb https://mirror.elxr.dev/elxr bianca-security main main-debian-community non-free-firmware contrib
+  
+$ whoami
+$ sudo passwd user
+
+$ sudo apt update
+# sudo apt install git -y  
+```
+  
+3.へ進んでください。  
+  
+### 2.2 準備  
   
 以下のことを確認してください。 
   
