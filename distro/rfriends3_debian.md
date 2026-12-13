@@ -90,8 +90,15 @@ $ whoami
 $ sudo passwd user
 
 $ sudo apt update
-# sudo apt install git -y  
-```
+$ sudo apt install git -y  
+```  
+  
+もし、guiをインストールしたいのなら  
+  
+```  
+$ sudo apt install -y task-xfce-desktop
+$ sudo reboot 
+```  
   
 3.へ進んでください。  
   
