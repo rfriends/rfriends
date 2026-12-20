@@ -29,7 +29,7 @@ Apache2版を追加しました。(2025/08/15)
 ![1](https://github.com/user-attachments/assets/38b186a6-e203-43b2-a2d9-27e2d07aae42)
   
 初 版　2024/02/23  
-第38版　2026/12/13
+第39版　2026/12/21
   
 ## １．ディストリビューション  
 
@@ -53,6 +53,7 @@ Apache2版を追加しました。(2025/08/15)
 |2026/11/01|〇| Kubuntu (D13)|26.04.1||  
 |2026/11/30|〇| Kubuntu (D13)|26.10|new!|  
 |2026/05/25|〇| Linux Mint|22.3|ubuntu24.04|  
+|2026/12/21|〇| Linux Mint|27|ubuntu26.04|  
 |2025/04/26|〇| ZORIN OS|17.3|ubuntu22.04|  
 |2025/12/11|〇| ZORIN OS|18|ubuntu24.04|  
 |2026/12/13|△| Pop!_OS|26.04|ubuntu26.04<br>uefi,secure boot off|  
