@@ -3,8 +3,8 @@ title: rfriends3で簡単にラジオ録音
 tags: [rfriends3, ラジコ録音, Webブラウザ]
 ---
 
-## rfriends3で簡単にラジオ録音  
-<img width="600" height="200" alt="rf3" src="https://github.com/user-attachments/assets/3971fce9-4c0f-4e45-863c-96746093995d" />
+<img width="600" height="327" alt="623612934-db0cbaa7-f9df-40ee-9125-cc54103e57f9" src="https://github.com/user-attachments/assets/2923cdb7-98f3-4cc0-9861-7c5b6bdcbd4c" />
+
 
   
 > [!IMPORTANT]   
