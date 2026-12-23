@@ -1,11 +1,8 @@
 <img width="400" alt="f0818127-0bac-4205-b3ca-d8a663e16557" src="https://github.com/user-attachments/assets/db0cbaa7-f9df-40ee-9125-cc54103e57f9" />
 
   
-> [!IMPORTANT]  
-> rfriends3がインストールできない件は、現在復旧しています。(2026/11/24)
->   
-> PHP2shell脆弱性の対応状況(2026/10/22)  
-> FAQ参照 (081 PHP2shell脆弱性が問題になっていますが、大丈夫でしょうか？)    
+> [!IMPORTANT]   
+> PHP2shell脆弱性の対応状況(2026/10/22)    
 > [https://rfriends.github.io/rfriends/manual/faq.html](https://rfriends.github.io/rfriends/manual/faq.html)    
   
 rfriends3の特徴  
