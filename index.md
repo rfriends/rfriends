@@ -1,25 +1,26 @@
-<img width="400" alt="f0818127-0bac-4205-b3ca-d8a663e16557" src="https://github.com/user-attachments/assets/db0cbaa7-f9df-40ee-9125-cc54103e57f9" />
+## rfriends3で簡単にラジオ録音  
+<img width="600" height="200" alt="rf3" src="https://github.com/user-attachments/assets/3971fce9-4c0f-4e45-863c-96746093995d" />
 
   
 > [!IMPORTANT]   
 > PHP2shell脆弱性の対応状況(2026/10/22)    
 > [https://rfriends.github.io/rfriends/manual/faq.html](https://rfriends.github.io/rfriends/manual/faq.html)    
   
-rfriends3の特徴  
+### rfriends3の特徴  
 
 * Raspios, Windows, Linux, BSD, macOS, ChromeOS, docker, Termux, Volumio, MoodeAudio 等に対応。  
 * 操作がWEBサーバ（Lighttpd）経由で出来、とても簡単になっています。
 * PC,MAC,スマホ等WEBブラウザ(chrome,edge,firefox,safari等)が動作するものであれば、操作する端末はなんでも可能です。
 * sambaによるファイル共有、従来のsshによるcuiアクセスもできます。
 
-録音・予約・再生・聴取機能 
+### 録音・予約・再生・聴取機能 
   
 * ラジコ、NHKらじるらじる、タイムフリー30、エリアフリー、聞き逃し、ゴガク
 * ポッドキャスト（apple, lfr, nhk, jfn, radiko）
 * OTTAVA、AFN GO、コミュニティFM (リスラジ -ListenRadio-、JCBA, FM++)
 * radiko タイムフリーのaiチャプターに対応。  
    
-rfriends3の操作イメージ         
+### rfriends3の操作イメージ         
 <img width="400" alt="rfriends3配信アーキテクチャ図" src="https://github.com/user-attachments/assets/4b0deb97-5aeb-4d9b-aeeb-717e7c77714a" />
   
  * [お知らせ](info.md)
