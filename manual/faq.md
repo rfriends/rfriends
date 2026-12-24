@@ -45,7 +45,7 @@ brew upgrade
 JCBA のサイトでも表示されないと思います。確認してみてください。   
 例 : https://www.jcbasimul.com/radionanami  
   
-### 093 ラズパイで、radiko podcast が20件しか一覧に表示されません(1.6.8-b10)。　　
+### 093 ラズパイで、radiko podcast のエピソードが20件しか一覧に表示されません(1.6.8-b10)。　　
   
 OSが古い(例えば、bullseye)と20件までとなります。  
 bookworm以降を使用してください。次ページが表示されるようになります。  
