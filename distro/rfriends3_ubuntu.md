@@ -54,7 +54,7 @@ Apache2版を追加しました。(2025/08/15)
 |2026/11/30|〇| Kubuntu (D13)|26.10|new!|  
 |2026/05/25|〇| Linux Mint|22.3|ubuntu24.04|  
 |2026/12/21|〇| Linux Mint|27|ubuntu26.04|  
-|2025/04/26|〇| ZORIN OS|17.3|ubuntu22.04|  
+|2025/04/26|△| ZORIN OS|17.3|ubuntu22.04|  
 |2025/12/11|〇| ZORIN OS|18|ubuntu24.04|  
 |2026/12/13|△| Pop!_OS|26.04|ubuntu26.04<br>uefi,secure boot off|  
   
