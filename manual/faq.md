@@ -32,6 +32,12 @@ brew update
 brew upgrade  
   
 <hr>  
+
+### 093 ラズパイで、radiko podcast が20件しか一覧に表示されません(1.6.8-b10)。　　
+  
+OSが古い(例えば、bullseye)と20件までとなります。  
+bookworm以降を使用してください。次ページが表示されるようになります。  
+または、apple podcast等で同じ番組があれば、そちらを選択してください。  
   
 ### 092 ラズパイzeroで、timefreeの聴取が開始まで異様に時間がかかる。　　
   
