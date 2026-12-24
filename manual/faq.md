@@ -32,7 +32,14 @@ brew update
 brew upgrade  
   
 <hr>  
-
+  
+### 094 コミュニティFMで、放送中の番組が表示されない局があります(1.6.8-b10)。　　
+  
+現在、OTTAVA,リスラジ,JCBAに対応しています。  
+ただし、JCBAの一部の局は番組表が提供されていません。  
+JCBA のサイトでも表示されないと思います。確認してみてください。   
+例 : https://www.jcbasimul.com/radionanami  
+  
 ### 093 ラズパイで、radiko podcast が20件しか一覧に表示されません(1.6.8-b10)。　　
   
 OSが古い(例えば、bullseye)と20件までとなります。  
