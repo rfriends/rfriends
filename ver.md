@@ -18,6 +18,7 @@ OTTAVA,リスラジ、JCBA
   
 ・radiko podcast (b10)  
 次ページのエピソード再生がエラーになるのを修正  
+注）古いOS(例：bullseye)の場合、次ページなしになります。  
   
 ・vbs -> ps1(b9)  
 Windows版でリアルタイム録音ができなくなっていたのを修正    
