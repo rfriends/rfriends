@@ -48,7 +48,7 @@ Apache2版を追加しました。(2025/08/15)
 |2025/04/26|◎| Debian (Bookworm)|12||  
 |2026/04/24|〇| Debian (Trixie)|13.4||  
 |2025/05/02|〇| Kali linux|-||  
-|2026/12/13|△| eLxr linux|26.04|13 あまりお勧めしません|  
+|2026/12/13|△| eLxr linux|26.04|13 お勧めしません|  
 ||-| Sparky linux 8.1|13||  
 ||-| LMDE7(Linux Mint Debian Edition)|13||  
   
