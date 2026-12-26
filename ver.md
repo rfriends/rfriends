@@ -35,7 +35,7 @@ Windows版のリアルタイム録音関連で、vbs -> ps1に変更（**バグ�
     
 1.6.7a -> 1.6.8-b6  
   
-・ffmpeg 9 対応(b6)    
+・ffmpeg 9 対応    
   
 ・radiko podcast  
 　次頁対応  
