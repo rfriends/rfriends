@@ -36,7 +36,7 @@ XXXXX.img.gzファイルが保存されますが、解凍の必要はありま�
   
 64bit版(3/4/zero2)  
 1.5.0d  
-[rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz)  
+~~[rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz)~~  
   
 <hr>
   
@@ -44,11 +44,11 @@ XXXXX.img.gzファイルが保存されますが、解凍の必要はありま�
   
 32bit版(全モデル)  
 1.6.6h  
-[rfriends3_1.6.6h_raspios_trixie_202612271724.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_1.6.6h_raspios_trixie_202612271724.img.gz)  
+[rfriends3_raspios_trixie_202612271724.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_raspios_trixie_202612271724.img.gz)  
 
 64bit版(3/4/zero2)  
 1.6.6h  
-[rfriends3_1.6.6h_raspios_trixie_64_202612272024.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_1.6.6h_raspios_trixie_64_202612272024.img.gz)  
+[rfriends3_raspios_trixie_64_202612272024.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_raspios_trixie_64_202612272024.img.gz)  
   
   
 ## ２．イメージをmicroSDに書く。(Windows,Linux,macOS)  
