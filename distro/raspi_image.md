@@ -44,11 +44,11 @@ XXXXX.img.gzファイルが保存されますが、解凍の必要はありま�
   
 32bit版(全モデル)  
 1.6.6h  
-[rfriends3_raspios_trixie_202612271724.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_raspios_trixie_202612271724.img.gz)  
+[rfriends3_trixie_202612271724.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_trixie_202612271724.img.gz)  
 
 64bit版(3/4/zero2)  
 1.6.6h  
-[rfriends3_raspios_trixie_64_202612272024.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_raspios_trixie_64_202612272024.img.gz)  
+[rfriends3_trixie_64_202612272024.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_trixie_64_202612272024.img.gz)  
   
   
 ## ２．イメージをmicroSDに書く。(Windows,Linux,macOS)  
