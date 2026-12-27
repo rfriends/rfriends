@@ -36,7 +36,7 @@ XXXXX.img.gzファイルが保存されますが、解凍の必要はありま�
   
 64bit版(3/4/zero2)  
 1.5.0d  
-~~[rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz)~~  
+[rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz](https://ss1.xrea.com/rf3.s331.xrea.com/storage/rfriends3_1.5.0d_raspios_bookworm_64_202607090451.img.gz)  
   
 <hr>
   
