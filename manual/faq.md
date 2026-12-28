@@ -31,8 +31,29 @@ sudo apt update && sudo apt upgrade -y
 brew update  
 brew upgrade  
   
-<hr>  
+<hr>
+  
+### 096 mx linuxを使っていますが同一LAN内なのに他PCからrfriends3にアクセスできません。　　
+mx linux自身なら、localhost:8000,IP address:8000でアクセスできます。  
 
+初期時はファイヤオールが有効になっているためです。  
+  
+```  
+$ sudo ufw status verbose
+
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+```  
+ポート8000を許可してください。  
+
+```  
+$ sudo ufw allow 8000
+
+Rule added
+Rule added (v6)
+```  
   
 ### 095 ffmpeg 9 を使用していますが、録音できません。　　
   
