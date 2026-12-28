@@ -49,6 +49,7 @@ Apache2版を追加しました。(2025/08/15)
 |2026/04/24|〇| Debian (Trixie)|13.4||  
 |2025/05/02|〇| Kali linux|-||  
 |2026/12/13|△| eLxr linux|26.04|13 お勧めしません|  
+|2026/12/28|〇| MX linux(xfce)|25.4|Debian 13.8　lighttpd版使用<br>fluxboxはおすすめしない|  
 ||-| Sparky linux 8.1|13||  
 ||-| LMDE7(Linux Mint Debian Edition)|13||  
   
@@ -68,7 +69,6 @@ Apache2版を追加しました。(2025/08/15)
 |2026/02/06|〇| Devuan (excalibur)|6.1|Debian 13|  
 |2025/04/28|△| MX linux|21.3|Debian 11|  
 |2026/02/06|△| MX linux|25|Debian 13　lighttpd版使用|  
-|2026/12/28|〇| MX linux(systemd xfce)|25.4|Debian 13.8　lighttpd版使用<br>fluxboxはおすすめしない|  
 |2025/04/30|〇| antiX linux|23.2|Debian 12|  
     
   
