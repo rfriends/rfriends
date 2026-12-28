@@ -68,7 +68,7 @@ Apache2版を追加しました。(2025/08/15)
 |2026/02/06|〇| Devuan (excalibur)|6.1|Debian 13|  
 |2025/04/28|△| MX linux|21.3|Debian 11|  
 |2026/02/06|△| MX linux|25|Debian 13　lighttpd版使用|  
-|2026/12/28|✖| MX linux(xfce)|25.4|Debian 13.8　lighttpd版使用<br>fluxboxはおすすめしない|  
+|2026/12/28|〇| MX linux(systemd xfce)|25.4|Debian 13.8　lighttpd版使用<br>fluxboxはおすすめしない|  
 |2025/04/30|〇| antiX linux|23.2|Debian 12|  
     
   
