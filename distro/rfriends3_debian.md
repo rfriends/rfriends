@@ -29,7 +29,7 @@ Apache2版を追加しました。(2025/08/15)
 ![1](https://github.com/user-attachments/assets/38b186a6-e203-43b2-a2d9-27e2d07aae42)
   
 初 版　2024/02/23  
-第37版　2026/12/24 
+第38版　2026/12/28 
   
 ## １．ディストリビューション  
 
@@ -68,6 +68,7 @@ Apache2版を追加しました。(2025/08/15)
 |2026/02/06|〇| Devuan (excalibur)|6.1|Debian 13|  
 |2025/04/28|△| MX linux|21.3|Debian 11|  
 |2026/02/06|〇| MX linux|25|Debian 13　lighttpd版使用|  
+|2026/12/28|△| MX linux(fluxbox)|25.4|Debian 13.8　lighttpd版使用<br>サウンドが安定しない|  
 |2025/04/30|〇| antiX linux|23.2|Debian 12|  
     
   
