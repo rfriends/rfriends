@@ -114,9 +114,9 @@ RaspberryPiのLEDが点滅し、しばらくすると点灯に変わります。
 ## ５．rfriends3にアクセスする。  
   
 Webサーバ（lighttpd/apache2）が自動で起動しているので、任意ブラウザでアクセスする。  
-32bit版　http://rpi-bookworm:8000   
+http://rpi-bookworm:8000   
 または  
-64bit版　http://rfriends3:8000   
+http://rfriends3:8000   
   
 アクセスに成功すると、ブラウザにこんな感じで表示されると思います。  
   
