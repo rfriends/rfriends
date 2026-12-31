@@ -137,7 +137,8 @@ sudoがない場合
 再起動が必要かもしれません。  
   
 4) 実行shは、install_debian.sh または、install_debian_apache2.sh です。  
-ただしinstall_debian.sh をおすすめします。
+systemdの場合は、install_debian.sh をおすすめします。  
+initの場合は、install_debian_apache2.sh をおすすめします。  
   
 ## ３．rfriends3のダウンロードとインストール  
   
