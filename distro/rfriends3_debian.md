@@ -53,7 +53,7 @@ Apache2版を追加しました。(2025/08/15)
 ||-| Sparky linux 8.1|13||  
 ||-| LMDE7(Linux Mint Debian Edition)|13||  
   
- ・linux開発環境  
+ ・linux開発環境 (install_debiansh)    
    
 |最終確認|判定|ディストロ|Ver.|備考|   
 |---|:---:|---|---|---|  
@@ -61,14 +61,14 @@ Apache2版を追加しました。(2025/08/15)
 |2025/04/25|〇| Chromeos flex|135|Debian 12|   
 |2025/02/26|〇| Android(pixel)|15, 16|Debian 12|  
   
- ・init  
+ ・init (install_debian_apache2.sh)  
    
 |最終確認|判定|ディストロ|Ver.|備考|   
 |---|:---:|---|---|---|  
-|2025/04/28|〇| Devuan (Daedalus)|5|Debian 12 apache版|  
-|2026/02/06|〇| Devuan (excalibur)|6.1|Debian 13 apache版| 
+|2025/04/28|〇| Devuan (Daedalus)|5|Debian 12|  
+|2026/02/06|〇| Devuan (excalibur)|6.1|Debian 13| 
 |2025/04/28|△| MX linux|21.3|Debian 11|  
-|2026/02/06|△| MX linux|25|Debian 13　lighttpd版使用|  
+|2026/02/06|△| MX linux|25|Debian 13|  
 |2025/04/30|〇| antiX linux|23.2|Debian 12|  
     
   
