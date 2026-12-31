@@ -40,6 +40,8 @@ Apache2版を追加しました。(2025/08/15)
 > ここでは、systemd以外のものをすべてinitと記述しています。 (pgrep -o systemd)  
 > 突っ込みどころ満載ですが、お許しください。  
   
+・systemd (install_debian.sh)    
+     
 |最終確認|判定|ディストロ|Ver.|備考|   
 |---|:---:|---|---|---|  
 |2025/05/03|✕| Debian (Stretch)|9|サポート切れ|  
@@ -53,7 +55,7 @@ Apache2版を追加しました。(2025/08/15)
 ||-| Sparky linux 8.1|13||  
 ||-| LMDE7(Linux Mint Debian Edition)|13||  
   
- ・linux開発環境 (install_debiansh)    
+ ・linux開発環境 (install_debian.sh)    
    
 |最終確認|判定|ディストロ|Ver.|備考|   
 |---|:---:|---|---|---|  
